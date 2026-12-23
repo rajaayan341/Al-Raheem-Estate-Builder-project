@@ -1,0 +1,22 @@
+Put real photographs (JPG) in the same folder as index.html.
+Use EXACTLY these file names. Until a photo is added, the drawing is shown.
+
+dha-phase-5-10-marla-plot.jpg  <-  DHA Phase 5 - 10 Marla Plot
+dha-phase-6-1-kanal-plot.jpg  <-  DHA Phase 6 - 1 Kanal Plot
+soan-garden-5-marla-plot.jpg  <-  Soan Garden - 5 Marla Plot
+media-town-10-marla-plot.jpg  <-  Media Town - 10 Marla Plot
+police-foundation-8-marla-plot.jpg  <-  Police Foundation - 8 Marla Plot
+jinnah-garden-5-marla-plot.jpg  <-  Jinnah Garden - 5 Marla Plot
+dha-phase-2-1-kanal-house.jpg  <-  DHA Phase 2 - 1 Kanal House
+dha-phase-7-10-marla-house.jpg  <-  DHA Phase 7 - 10 Marla House
+bahria-town-phase-8-sector-e-street-20-brand-new-house.jpg  <-  Bahria Town Phase 8, Sector E, Street 20 - Brand new House
+pakistan-town-7-marla-house.jpg  <-  Pakistan Town - 7 Marla House
+cbr-town-5-marla-house.jpg  <-  CBR Town - 5 Marla House
+gulberg-greens-1-kanal-farmhouse.jpg  <-  Gulberg Greens - 1 Kanal Farmhouse
+pwd-main-road-commercial-shop.jpg  <-  PWD Main Road - Commercial Shop
+soan-garden-3-bedroom-portion.jpg  <-  Soan Garden - 3 Bedroom Portion
+bahria-town-phase-8-sector-e.jpg  <-  Bahria Town Phase 8, Sector E
+dha-islamabad.jpg  <-  DHA Islamabad
+soan-garden-homes.jpg  <-  Soan Garden Homes
+pakistan-town-and-media-town.jpg  <-  Pakistan Town & Media Town
+gulberg-greens-and-jinnah-garden.jpg  <-  Gulberg Greens & Jinnah Garden
